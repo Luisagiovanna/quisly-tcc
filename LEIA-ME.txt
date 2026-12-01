@@ -1,0 +1,77 @@
+QUISLY 1.1 — APLICACAO LOCAL PARA O TCC
+
+COMO ABRIR
+1. Extraia todo o ZIP.
+2. Abra INICIAR-QUISLY.cmd.
+3. Acesse http://127.0.0.1:5173 no mesmo navegador em que criou a conta.
+4. Mantenha a janela do servidor aberta.
+Requisito: Node.js 22.12 ou mais recente. A primeira instalacao precisa de internet.
+Nao abra index.html diretamente. localhost e 127.0.0.1 sao enderecos distintos
+para o armazenamento do navegador: mantenha 127.0.0.1 para usar sua conta atual.
+
+FUNCIONALIDADES
+- Cadastro e login locais; senhas derivadas com PBKDF2 e salt individual.
+- Recuperacao local por codigo de uso unico: gere-o nas configuracoes e guarde-o.
+  Nao ha recuperacao por e-mail. Sem codigo, nao e possivel recuperar a senha.
+- 65 questoes: 5 iniciais e 60 novas, com 5 alternativas, dica e explicacao.
+- Banco novo: Historia 15; Geografia 10; Filosofia 9; Sociologia 6;
+  Ingles 10; Espanhol 10. Total: 60 novas.
+- Questões novas sao AUTORAIS no estilo ENEM. Nao sao transcricoes oficiais,
+  nem possuem ano ou numero de prova atribuido sem verificacao.
+- Questoes filtradas por materia, tema e escolha de lingua estrangeira.
+- Nao ha repeticao de questao dentro de uma atividade ou simulado.
+  Uma fase usa apenas os itens disponiveis do tema (em geral 3 a 6).
+  Fases diferentes podem reutilizar itens do mesmo tema para revisao.
+- Jornada com progresso real; proxima fase liberada ao atingir 50% de acertos.
+- Dicas, segunda tentativa, explicacoes e revisao dos erros reais.
+- Simulados de 10, 30 (Humanas) e 45 questoes, com cronometro,
+  navegacao, contagem de puladas, resultado e historico reaberto para revisao.
+- XP, moedas, conquistas, nivel, sequencia e desempenho persistidos.
+- Perfil, personalizacao do avatar e loja com moedas do jogo, sem dinheiro real.
+- Ranking geral, por liga, semanal e lista de amigos entre contas deste navegador.
+- Redacao: 3 temas autorais, 9 licoes abertas para leitura, progresso de leitura,
+  rascunhos por tema, salvamento de textos completos, historico, autoavaliacao e download.
+- Editor de questoes com validacao, rascunho, revisao, publicacao, edicao,
+  pesquisa, filtros, arquivamento reversivel e exportacao JSON do banco.
+- Configuracoes de perfil, idioma, sons, melodia, reducao de movimento,
+  avisos dentro do app e exportacao dos dados da conta sem senha.
+- Lembretes aparecem enquanto o aplicativo estiver aberto.
+- Layout responsivo e botoes de atividade livres da barra inferior no celular.
+
+LIMITES QUE PRECISAM CONSTAR NO TCC
+Esta entrega funciona LOCALMENTE. Nao ha Supabase, login Google, sincronizacao
+entre aparelhos, e-mail, push com app fechado, correcao por professor ou nota
+ENEM automatica. A autoavaliacao de redacao e feita pela propria pessoa.
+O ranking e real entre contas locais e nao representa uma comunidade online.
+O editor de conteudo e local e nao deve ser apresentado como painel administrativo
+com controle de acesso de producao.
+A exportacao dos dados e para consulta; nao inclui importacao/restauracao da conta.
+Limpar dados do navegador pode apagar contas, progresso e questoes personalizadas.
+A aplicacao nao foi publicada nem enviada ao GitHub nesta entrega.
+Os textos de questoes e redacao devem passar por revisao pedagogica antes de uso
+como material didatico de uma instituicao.
+
+REFERENCIAS
+Acervo oficial de provas e gabaritos do ENEM:
+https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos
+Matriz historica de referencia do ENEM:
+https://download.inep.gov.br/download/enem/matriz_referencia.pdf
+Os links sao referencias de estrutura e consulta; o banco novo e autoral.
+
+VERIFICACAO
+npm test       - verifica banco, selecao, idiomas, publicacao, login,
+                 recuperacao, pontuacao e persistencia em dados isolados de teste.
+npm run check  - verifica os tipos TypeScript.
+npm run build  - gera a versao de producao em dist.
+Os tres comandos passaram nesta entrega.
+
+No navegador foram verificados: fases por tema, segunda tentativa, dica,
+resultado, revisao real de erro, desbloqueio, simulado com navegacao e puladas,
+redacao completa e autoavaliacao, licao lida, espanhol, reducao de movimento,
+editor (validacao, rascunho, previa, publicacao, pesquisa, arquivamento e exportacao),
+ranking local e semanal, permanencia da sessao/progresso apos recarregar,
+layout de celular (390 px) e ausencia de transbordamento horizontal.
+A recuperacao de senha foi testada na logica com conta ficticia, sem alterar
+a senha da usuaria. Nao foi realizada avaliacao pedagogica independente.
+
+O codigo esta em src/. Os testes nao acessam nem alteram contas reais.

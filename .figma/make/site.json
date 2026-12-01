@@ -1,0 +1,12 @@
+{
+  "title": "Quisly — Aprenda e pratique",
+  "language": "pt-BR",
+  "description": "Plataforma de estudos com questões, simulados, redação e acompanhamento de progresso.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
