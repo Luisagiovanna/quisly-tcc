@@ -2,6 +2,14 @@
 
 Aplicação de estudos em React, TypeScript e Vite, desenvolvida a partir do projeto original do Figma Make, com identidade visual preservada.
 
+## Acessar o aplicativo
+
+**[Abrir o Quisly no navegador](https://luisagiovanna.github.io/quisly-tcc/)**
+
+O aplicativo é publicado pelo GitHub Pages. Cada pessoa cria sua conta no próprio navegador; os dados continuam locais, sem sincronização entre aparelhos. A conta criada na versão local do computador não é transferida automaticamente para o endereço público.
+
+As alterações enviadas à branch `main` são testadas e publicadas automaticamente. A configuração do Pages deve usar **GitHub Actions** como origem.
+
 ## Executar
 
 Requisito: Node.js 22.12 ou mais recente (LTS recomendado).
